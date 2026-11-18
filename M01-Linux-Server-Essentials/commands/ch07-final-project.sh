@@ -371,7 +371,7 @@ sudo /usr/local/bin/handover-check.sh > /tmp/check.txt || grep FAIL /tmp/check.t
 # [Host PC] (Get-Date) - $start | Select-Object Hours, Minutes
 
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────────
 # [Host PC] VBoxManage createvm --name ubuntu --ostype Ubuntu_64 --register
 # [Host PC] VBoxManage modifyvm ubuntu --cpus 2 --memory 2048 --ioapic on --firmware efi --graphicscontroller vmsvga --vram 16 --nic1 nat --nic2 hostonly --hostonlyadapter2 "VirtualBox Host-Only Ethernet Adapter"
 

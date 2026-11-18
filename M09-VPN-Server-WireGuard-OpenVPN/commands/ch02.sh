@@ -138,7 +138,7 @@ sudo systemctl stop openvpn-client@somchai
 # บนเครื่อง laptop
 sudo wg-quick up wg0
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y openvpn easy-rsa
 sudo mkdir -m 700 /etc/openvpn/easy-rsa
 sudo cp -r /usr/share/easy-rsa/* /etc/openvpn/easy-rsa/

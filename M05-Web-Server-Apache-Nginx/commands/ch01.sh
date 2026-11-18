@@ -95,7 +95,7 @@ sudo apachectl configtest; echo "rc=$?"
 sudo sed -i 's|DocumentRot /var/www/site2|DocumentRoot /var/www/site2|' /etc/httpd/conf.d/site2.conf
 sudo apachectl configtest
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo a2ensite site1
 sudo a2dissite 000-default
 ls -l /etc/apache2/sites-enabled/

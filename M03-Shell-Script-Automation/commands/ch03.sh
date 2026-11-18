@@ -36,6 +36,6 @@ for f in *.conf; do sed -i.bak 's/^port=.*/port=9090/' "$f"; done
 grep -H '^port=' *.conf
 ls *.bak
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 ./top-failed.sh 10 /var/log/auth.log
 journalctl -u ssh --since today | grep "Failed password" | grep -oE 'from [0-9.]+' | sort | uniq -c

@@ -126,6 +126,6 @@ sudo systemctl restart chronyd
 # บนเครื่อง ns2
 chronyc sources | tail -1
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y kea-dhcp4-server kea-dhcp-ddns-server
 sudo systemctl restart kea-dhcp4-server kea-dhcp-ddns-server

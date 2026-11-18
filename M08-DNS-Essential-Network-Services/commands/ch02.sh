@@ -109,7 +109,7 @@ dig @192.168.56.30 www.isc.org +short
 docker exec pihole pihole deny ads.example.org
 dig @192.168.56.30 ads.example.org +short
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y unbound
 sudo cp lan.conf /etc/unbound/unbound.conf.d/
 sudo unbound-checkconf

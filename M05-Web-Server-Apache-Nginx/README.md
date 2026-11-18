@@ -22,7 +22,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 แก้ชื่อเว็บ (server_name, ServerName) และ path ของใบรับรองให้ตรงกับเครื่องก่อน reload ทุกครั้ง
 บน Ubuntu ให้วางไฟล์ของ Nginx ใน /etc/nginx/sites-available แล้ว ln -s ไปที่ sites-enabled
-และไฟล์ของ Apache ใน /etc/apache2/sites-available แล้วใช้ a2ensite ตามกล่อง Ubuntu ในเล่ม
+และไฟล์ของ Apache ใน /etc/apache2/sites-available แล้วใช้ a2ensite ตามหัวข้อสำหรับผู้ใช้ Ubuntu ในเล่ม
 
 ## Lab HTTPS ด้วย Pebble
 

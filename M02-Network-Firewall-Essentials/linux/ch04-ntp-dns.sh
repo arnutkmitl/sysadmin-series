@@ -70,7 +70,7 @@ echo "192.168.56.10  web01.example.lan  web01" | sudo tee -a /etc/hosts
 timedatectl; hostnamectl --static; chronyc tracking | head -3
 
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────────
 # [Ubuntu]
 cat /etc/chrony/sources.d/ubuntu-ntp-pools.sources | grep ^pool
 chronyc -N sources

@@ -25,4 +25,4 @@ SysAdmin Pocket Series M17 โดย ดร.อาณัติ รัตนถ�
 
 ทดสอบบน Rocky Linux 10.2 กับ rsync 3.5.0, BorgBackup 1.4.5, restic 0.19.1, rest-server 0.14.0, SeaweedFS 4.54,
 MariaDB 10.11, PostgreSQL 16, Docker CE, ReaR 2.9, node_exporter 1.12.1, Prometheus v3.16.0 และ Grafana 13.3.1
-พร้อมกล่อง Ubuntu Server 26.04 เมื่อ 18 พฤศจิกายน 2569
+พร้อมหัวข้อสำหรับผู้ใช้ Ubuntu Server 26.04 เมื่อ 18 พฤศจิกายน 2569

@@ -62,6 +62,6 @@ sudo dnf install -y testssl nmap
 testssl --quiet --color 0 --add-ca /opt/pebble/certs/lab-root.pem https://site1.lab.test > /tmp/testssl.txt
 grep -E "Overall Grade|TLS 1  |TLS 1.1|TLS 1.2|TLS 1.3|Strict Transport" /tmp/testssl.txt
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y certbot python3-certbot-nginx python3-certbot-apache
 systemctl cat certbot.timer | grep -E 'OnCalendar|Randomized'

@@ -76,7 +76,7 @@ pct exec 201 -- dnf install -y openssh-server
 pct exec 201 -- systemctl enable --now sshd
 ssh -i /root/.ssh/lab root@192.168.56.62 'hostname; cat /etc/rocky-release'
 
-# ── 3.7 กล่อง Ubuntu Server 26.04 ───────────────────────────
+# ── 3.7 สำหรับผู้ใช้ Ubuntu Server 26.04 ────────────────────
 pct create 203 local:vztmpl/ubuntu-26.04-standard_26.04-1_amd64.tar.zst --hostname ubu1 \
     --unprivileged 1 --features nesting=1 --memory 512 --rootfs local-lvm:4 \
     --net0 name=eth0,bridge=vmbr1,ip=10.10.10.63/24,gw=10.10.10.1 --nameserver 1.1.1.1 --start 1

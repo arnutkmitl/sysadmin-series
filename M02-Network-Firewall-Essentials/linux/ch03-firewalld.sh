@@ -123,7 +123,7 @@ sudo journalctl -k --since "5 min ago" | grep 'DPT=3306'
 sudo firewall-cmd --set-log-denied=off
 
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────────
 # ⚠️ ถ้าสั่ง `ufw enable` ผ่าน SSH ก่อนอนุญาตพอร์ต SSH การเชื่อมต่อจะหลุดและเข้าเครื่องไม่ได้อีก ต้องแก้จาก Console
 # [Ubuntu]
 sudo ufw allow from 192.168.56.0/24 to any port 2222 proto tcp

@@ -143,7 +143,7 @@ sudo mariadb shop -e "EXPLAIN SELECT COUNT(*), SUM(qty) FROM orders WHERE custom
 sudo mariadb -vvv shop -e "SELECT COUNT(*), SUM(qty) FROM orders WHERE customer_id = 1234;" | grep "in set"
 sudo mariadb -e "SET GLOBAL long_query_time = 1"
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y mariadb-server mariadb-backup
 grep -vE "^\s*#|^\s*$" /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo ufw allow from 192.168.56.0/24 to any port 3306 proto tcp
