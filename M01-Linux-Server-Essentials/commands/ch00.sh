@@ -134,7 +134,7 @@ cat /etc/rocky-release
 rpm -q kernel openssh-server firewalld dnf
 
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────────
 # [Host PC] Get-FileHash "$env:USERPROFILE\Downloads\ubuntu-26.04.1-live-server-amd64.iso" -Algorithm SHA256
 
 # [Ubuntu]

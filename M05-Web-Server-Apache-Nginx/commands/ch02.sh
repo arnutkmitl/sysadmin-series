@@ -64,7 +64,7 @@ curl -s -o /dev/null -w 'plain %{size_download}\n' http://wp.lab.test$F
 curl -s -H 'Accept-Encoding: gzip' -o /dev/null -w 'gzip  %{size_download}\n' http://wp.lab.test$F
 curl -s -H 'Accept-Encoding: gzip' -o /dev/null -D - http://site1.lab.test/style.css | grep -iE 'HTTP|content-encoding|expires|cache-control'
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo ln -s /etc/nginx/sites-available/site1.conf /etc/nginx/sites-enabled/
 sudo rm /etc/nginx/sites-enabled/default
 sudo nginx -t && sudo systemctl reload nginx

@@ -18,7 +18,7 @@ SysAdmin Pocket Series M02 โดย ดร.อาณัติ รัตนถ�
 
 - ไม่มีป้าย คือรันบน server (Rocky Linux 10)
 - `# [client]` คือรันบนเครื่อง client
-- `# [Ubuntu]` คือคำสั่งในกล่อง Ubuntu สำหรับ Ubuntu Server 26.04
+- `# [Ubuntu]` คือคำสั่งในส่วนสำหรับผู้ใช้ Ubuntu (Ubuntu Server 26.04)
 - คำสั่งฝั่ง Host PC (VirtualBox, PowerShell) แยกไว้ใน `windows/`
 
 ## ค่าที่ต้องเปลี่ยนให้ตรงเครื่องของคุณ

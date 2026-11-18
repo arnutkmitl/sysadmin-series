@@ -92,7 +92,7 @@ sudo sed -i "s/2026111201 3600/2026111202 3600/" /var/named/192.168.56.rev
 sudo rndc reload 56.168.192.in-addr.arpa
 dig @192.168.56.51 -x 192.168.56.60 +short
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y bind9 bind9-utils bind9-dnsutils
 grep -v "^//" /etc/bind/named.conf
 sudo ufw allow 53

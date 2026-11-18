@@ -13,6 +13,6 @@ bash --version | head -1
 mkdir -p ~/scripts/{labs,production,templates,logs}
 ls ~/scripts
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt update
 sudo apt install -y shellcheck jq bc s-nail tar openssl git

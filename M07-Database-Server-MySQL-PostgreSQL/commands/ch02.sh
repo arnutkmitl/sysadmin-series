@@ -108,7 +108,7 @@ sudo -u postgres psql -d shop -c "EXPLAIN (ANALYZE, COSTS OFF) SELECT count(*), 
 sudo -u postgres psql -d shop -c "CREATE INDEX idx_orders_customer ON app.orders (customer_id);"
 sudo -u postgres psql -d shop -c "EXPLAIN (ANALYZE, COSTS OFF) SELECT count(*), sum(qty) FROM app.orders WHERE customer_id = 1234;"
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y postgresql
 grep -vE "^\s*#|^\s*$" /etc/postgresql/18/main/pg_hba.conf
 grep -E "^(ssl|ssl_cert_file|ssl_key_file)" /etc/postgresql/18/main/postgresql.conf

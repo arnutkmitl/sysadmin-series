@@ -162,7 +162,7 @@ sudo SITE=www.example.com ALLOWED_TCP="22 80 443" CERT_DAYS=21 ./security-audit.
 # ── คะแนนหลังจบบท ───────────────────────────────────────────
 sudo ./security-audit.sh -v | sed -n '/\] 16/,+1p;/\] 1[7-9]/p;/\] 2[0-9]/p;/\] 30/p;$p'
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo ./security-audit.sh -v | grep -A1 '\] 19'
 sudo ss -ltnp | grep ':25 '
 sudo postconf -e inet_interfaces=loopback-only && sudo systemctl restart postfix

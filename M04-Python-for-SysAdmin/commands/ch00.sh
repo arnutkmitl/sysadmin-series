@@ -17,6 +17,6 @@ pip install psutil paramiko requests pyyaml tabulate
 pip list | grep -iE "psutil|paramiko|requests|pyyaml|tabulate"
 ~/python-admin/.venv/bin/python -c "import psutil; print(psutil.__version__)"
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt install -y python3-venv
 python3 -m venv ~/python-admin/.venv

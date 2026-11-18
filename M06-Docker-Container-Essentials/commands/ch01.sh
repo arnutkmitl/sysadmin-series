@@ -97,7 +97,7 @@ docker run -d --name fw -p 8082:80 nginx:1.30
 docker run -d --name fwlocal -p 127.0.0.1:8083:80 nginx:1.30
 docker ps --format "{{.Names}} {{.Ports}}"
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────
 sudo apt-get update
 sudo apt-get install -y ca-certificates curl
 sudo install -m 0755 -d /etc/apt/keyrings

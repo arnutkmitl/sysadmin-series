@@ -64,7 +64,7 @@ sudo fail2ban-client set sshd unbanip 192.168.57.20
 sudo firewall-cmd --reload
 
 
-# ── กล่อง Ubuntu ────────────────────────────────────────────────
+# ── สำหรับผู้ใช้ Ubuntu ─────────────────────────────────────────
 # ไฟล์ตั้งค่าของหัวข้อนี้อยู่ที่ configs/ubuntu/etc/fail2ban/jail.local ในชุดดาวน์โหลด
 # [Ubuntu]
 sudo apt install -y fail2ban

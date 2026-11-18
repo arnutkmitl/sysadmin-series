@@ -26,4 +26,4 @@ SysAdmin Pocket Series M16 โดย ดร.อาณัติ รัตนถ�
 - อ่านคำเตือน ⚠️ ในเล่มก่อนรันคำสั่งที่หยุดบริการหรือปิดเครื่อง
 
 ทดสอบบน Rocky Linux 10.2 กับ nginx 1.26.3, HAProxy 3.0.5, keepalived 2.2.8, certbot 4.2.0, Traefik v3.7.19,
-Docker CE 29.10.0, Pebble v2.10.3 และ Prometheus v3.16.0 พร้อมกล่อง Ubuntu Server 26.04 เมื่อ 17 พฤศจิกายน 2569
+Docker CE 29.10.0, Pebble v2.10.3 และ Prometheus v3.16.0 พร้อมหัวข้อสำหรับผู้ใช้ Ubuntu Server 26.04 เมื่อ 17 พฤศจิกายน 2569
