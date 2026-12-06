@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ Mail Server
+# ไฟล์ประกอบหนังสือ Postfix & Dovecot Mail Server
 
 SysAdmin Pocket Series M13 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M13-Mail-Server-Postfix-Dovecot`

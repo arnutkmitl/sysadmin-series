@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ CI/CD & Git Essentials: Deploy อัตโนมัติใน 1 วัน
+# ไฟล์ประกอบหนังสือ CI/CD & Git Essentials: Deploy อัตโนมัติจาก Git
 
 SysAdmin Pocket Series M12 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M12-CICD-Git-Essentials`

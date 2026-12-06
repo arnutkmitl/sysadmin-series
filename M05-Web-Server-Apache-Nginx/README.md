@@ -1,4 +1,4 @@
-# ไฟล์ตั้งค่าและคำสั่งประกอบหนังสือ Web Server: Apache & Nginx
+# ไฟล์ตั้งค่าและคำสั่งประกอบหนังสือ Apache & Nginx Web Server
 
 SysAdmin Pocket Series M05 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M05-Web-Server-Apache-Nginx`

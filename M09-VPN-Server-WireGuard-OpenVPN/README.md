@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ VPN Server: WireGuard & OpenVPN
+# ไฟล์ประกอบหนังสือ WireGuard & OpenVPN Server
 
 SysAdmin Pocket Series M09 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M09-VPN-Server-WireGuard-OpenVPN`

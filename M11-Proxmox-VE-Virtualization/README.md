@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ Proxmox VE: สร้าง Virtual Lab ใน 1 วัน
+# ไฟล์ประกอบหนังสือ Proxmox VE: สร้างเซิร์ฟเวอร์เสมือนและ Virtual Lab
 
 SysAdmin Pocket Series M11 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M11-Proxmox-VE-Virtualization`
