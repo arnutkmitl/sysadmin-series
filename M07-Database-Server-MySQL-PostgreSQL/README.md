@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ Database Server: MySQL & PostgreSQL
+# ไฟล์ประกอบหนังสือ MariaDB & PostgreSQL Database Server
 
 SysAdmin Pocket Series M07 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M07-Database-Server-MySQL-PostgreSQL`

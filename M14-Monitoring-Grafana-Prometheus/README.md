@@ -1,4 +1,4 @@
-# ไฟล์ประกอบหนังสือ Monitoring with Grafana & Prometheus
+# ไฟล์ประกอบหนังสือ Grafana & Prometheus Monitoring
 
 SysAdmin Pocket Series M14 โดย ดร.อาณัติ รัตนถิรกุล (อ.หมวกแดง) สำนักพิมพ์ SysAdmin Knowledge Press
 ดาวน์โหลดได้ที่ https://github.com/arnutkmitl/sysadmin-series โฟลเดอร์ `M14-Monitoring-Grafana-Prometheus`
