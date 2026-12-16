@@ -19,7 +19,7 @@ cp .env.example .env                 # ใส่ User ID ของ LINE
 mkdir -m 700 secrets                 # สร้างไฟล์ตาม secrets/README.md
 docker compose up -d                 # ใช้ Token จริง
 docker compose -f docker-compose.yml -f lab-mock-api/docker-compose.lab.yml up -d   # ทดสอบด้วยปลายทางจำลอง
-./check-monitoring.sh                # ตรวจสุขภาพทั้ง stack
+./check-monitoring.sh                # ตรวจสอบสถานะทั้ง stack
 python3 make_dashboards.py           # สร้าง Dashboard JSON ใหม่หลังแก้ Query
 ```
 

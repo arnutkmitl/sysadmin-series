@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# quick-deploy.sh  ดึงโค้ดจาก Git, build, restart service, ตรวจสุขภาพ และย้อนกลับถ้าพัง
+# quick-deploy.sh  ดึงโค้ดจาก Git, build, restart service, ตรวจสอบสถานะ และย้อนกลับถ้าพัง
 # ใช้: sudo ./quick-deploy.sh staging   หรือ   sudo ./quick-deploy.sh production
 # ---- ตัวแปรที่ต้องแก้ ----
 case ${1:-} in

@@ -1,6 +1,6 @@
 #!/bin/bash
 # /home/admin/monitoring/check-monitoring.sh
-# ตรวจสุขภาพ Monitoring stack ของ M14 ทีละส่วน แสดง OK / WARN / FAIL
+# ตรวจสอบสถานะ Monitoring stack ของ M14 ทีละส่วน แสดง OK / WARN / FAIL
 # exit 0 = ปกติ, 1 = มี WARN, 2 = มี FAIL (ใช้กับ cron หรือ CI ได้)
 cd "$(dirname "$0")" || exit 2
 
